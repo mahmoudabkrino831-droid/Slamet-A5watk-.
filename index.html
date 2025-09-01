@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام الحضور والغياب</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f9; text-align: center; padding: 50px; }
+    form { background: white; padding: 20px; border-radius: 10px; display: inline-block; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    input, textarea, button { margin: 10px; padding: 10px; width: 90%; border-radius: 5px; border: 1px solid #ccc; }
+    button { background: #28a745; color: white; cursor: pointer; border: none; }
+    button:hover { background: #218838; }
+    #msg { margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>تسجيل الحضور والغياب</h2>
+  <form id="attendanceForm">
+    <input type="text" name="name" placeholder="الاسم" required><br>
+    <input type="text" name="number" placeholder="الرقم" required><br>
+    <input type="date" name="birthday" placeholder="تاريخ الميلاد" required><br>
+    <textarea name="comment" placeholder="اكتب تعليقك هنا"></textarea><br>
+    <button type="submit">تسجيل</button>
+  </form>
+  <p id="msg"></p>
+  <script src="app.js"></script>
+</body>
+</html>
